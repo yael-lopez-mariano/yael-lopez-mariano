@@ -41,7 +41,7 @@
   <li><b>Backend & APIs:</b> C#, .NET, Java, Python, Node.js, REST APIs</li>
   <li><b>Frontend:</b> React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind</li>
   <li><b>Databases:</b> MySQL, SQL, MongoDB</li>
-  <li><b>Cloud & DevOps:</b> AWS, Azure, Docker, Git, GitHub, CI/CD</li>
+  <li><b>Cloud & DevOps:</b> AWS, Azure, Docker, Git, GitHub, CI/CD, Azure</li>
   <li><b>Mobile:</b> Android Studio, Kotlin, Java, Jetpack Compose</li>
   <li><b>Architecture:</b> Clean Architecture, SOLID, OOP, Design Patterns</li>
   <li><b>AI & Automation:</b> Artificial Intelligence, AI-assisted Development</li>
