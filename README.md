@@ -28,23 +28,28 @@
   scalable, secure, and innovative software solutions.
 
   I specialize in <b>backend, frontend, databases, cloud
-  technologies, and mobile development</b>, transforming
-  ideas into efficient real-world applications.
+  computing, mobile development, and application security</b>,
+  transforming ideas into efficient real-world applications.
 
   🚀 Always learning, innovating, and exploring new
-  technologies, including <b>Artificial Intelligence</b>.
+  technologies, including <b>Artificial Intelligence,
+  DevOps, and Software Architecture</b>.
 
   <i>"What can be imagined can be programmed."</i>
 </p>
 
 <ul>
-  <li><b>Backend & APIs:</b> C#, .NET, Java, Python, Node.js, REST APIs</li>
-  <li><b>Frontend:</b> React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind</li>
-  <li><b>Databases:</b> MySQL, SQL, MongoDB</li>
-  <li><b>Cloud & DevOps:</b> AWS, Azure, Docker, Git, GitHub, CI/CD, Azure</li>
-  <li><b>Mobile:</b> Android Studio, Kotlin, Java, Jetpack Compose</li>
+  <li><b>Backend & APIs:</b> C#, .NET, Java, Python, Node.js, REST APIs, API Security</li>
+  <li><b>Frontend:</b> React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, React Router, Zustand, TanStack Query, Zod</li>
+  <li><b>Databases:</b> MySQL, SQL Server, Azure SQL Database, MongoDB, Database Design</li>
+  <li><b>Cloud & DevOps:</b> AWS, Azure, Docker, Git, GitHub, GitHub Actions, CI/CD, Azure Static Web Apps, Azure CLI, PowerShell</li>
+  <li><b>Mobile:</b> Android Studio, Kotlin, Java, Jetpack Compose, XML</li>
   <li><b>Architecture:</b> Clean Architecture, SOLID, OOP, Design Patterns</li>
-  <li><b>AI & Automation:</b> Artificial Intelligence, AI-assisted Development</li>
+  <li><b>Security:</b> Microsoft Entra ID, Authentication, Authorization, RBAC, Identity Management</li>
+  <li><b>Testing:</b> Unit Testing, Integration Testing</li>
+  <li><b>Monitoring:</b> Azure Monitor, Application Insights, KQL</li>
+  <li><b>Web Infrastructure:</b> DNS, Custom Domains, Cloud Deployment</li>
+  <li><b>AI & Automation:</b> Artificial Intelligence, Generative AI, Prompt Engineering, AI-assisted Development</li>
 </ul>
 
 
