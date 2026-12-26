@@ -44,6 +44,7 @@
   <li><b>Databases:</b> MySQL, SQL Server, Azure SQL Database, MongoDB, Database Design</li>
   <li><b>Cloud & DevOps:</b> AWS, Azure, Docker, Git, GitHub, GitHub Actions, CI/CD, Azure Static Web Apps, Azure CLI, PowerShell</li>
   <li><b>Mobile:</b> Android Studio, Kotlin, Java, Jetpack Compose, XML</li>
+  <li><b>Mobile:</b> Visul studio code, Java, Jetpack Compose, XML</li>
   <li><b>Architecture:</b> Clean Architecture, SOLID, OOP, Design Patterns</li>
   <li><b>Security:</b> Microsoft Entra ID, Authentication, Authorization, RBAC, Identity Management</li>
   <li><b>Testing:</b> Unit Testing, Integration Testing</li>
